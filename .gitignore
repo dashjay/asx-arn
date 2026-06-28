@@ -1,0 +1,12 @@
+# Raw announcement PDFs and extracted-text cache are large and fully
+# reproducible from the manifest via `python -m arn scrape`. We keep the
+# manifest and the human-readable summaries in git, but not the binaries.
+data/pdf/
+data/text/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
